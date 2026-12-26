@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "MDR",
+  "overlay": { "kind": "dialog", "width": 0.85, "height": 0.85 },
+  "palette": [{ "title": "MDR", "command": "mod.open", "args": { "name": "mdr-refine" }, "words": "mdr macrodata refinement numbers" }]
+}

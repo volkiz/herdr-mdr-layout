@@ -1,0 +1,32 @@
+{
+  "id": "root",
+  "type": "column",
+  "title": "MDR",
+  "preview": "mods/mdr/preview.svg",
+  "titlebar": "none",
+  "traffic_lights": [14, 26],
+  "theme": "mdr",
+  "ui_font": "Montserrat",
+  "font": "JetBrains Mono",
+  "background": "#00182d",
+  "terminal_padding": [6, 10],
+  "terminal_opacity": 0.8,
+  "children": [
+    { "id": "header", "type": "block", "size": { "px": 72 }, "window_drag": true,
+      "content": { "mod": "mdr", "props": { "role": "header" } } },
+    { "id": "stage", "type": "stack", "active": "main", "children": [
+    { "id": "main", "type": "block",
+      "background": { "image": "mods/mdr/crt.png", "fit": "cover" },
+      "padding": 8,
+      "content": { "tab": "active",
+        "pane": { "gap": 8, "background": "#01223d00",
+          "border": { "width": 2, "color": "#c8f4fc" },
+          "focus": { "width": 2, "color": "#50c5e4" },
+          "veil": 0.3, "lone": true } } },
+    { "id": "idle", "type": "block",
+      "background": { "image": "mods/mdr/crt.png", "fit": "cover" },
+      "content": { "mod": "mdr", "props": { "role": "numbers" } } } ] },
+    { "id": "bins", "type": "block", "size": { "px": 86 },
+      "content": { "mod": "mdr", "props": { "role": "bins" } } }
+  ]
+}
